@@ -4,7 +4,7 @@ version: 1.0.0
 description: Search public startup job listings on The Hub (thehub.io) in Denmark, Sweden, Norway, Finland, Iceland and other Europe, or remotely; fetch a posting by ID or URL. Use for The Hub jobs, Nordic startup jobs, startup internships, startupjob, ledige stillinger på The Hub, lediga jobb på startups, startup-työpaikat, or startup-harjoittelu. Does not apply to unrelated products called Hub.
 context: fork
 allowed-tools: Bash(bun run .agents/skills/thehub-search/cli/src/cli.ts *)
-enabled: true  # set to false to keep this portal installed but have /scrape skip it
+enabled: false  # The Hub's terms forbid saving its content - ships opt-in; read "Personal use only" below before setting true
 ---
 
 # The Hub job search
@@ -14,10 +14,13 @@ paid service, or runtime dependency is needed. Requires Bun on PATH.
 
 ## Personal use only
 
-The Hub's [terms](https://thehub.io/terms) let users view and print its content
-for personal, non-commercial use only and forbid other copying, saving or
-reuse without written consent. Use this skill for your own job search: keep
-volume low, and do not republish, store or commercially use the results.
+The Hub's [terms](https://thehub.io/terms) (last updated 08.08.2024, checked
+30.11.2026) let users view and print its content for personal, non-commercial
+use only, and say: "You may not otherwise copy, save or otherwise reproduce,
+adapt, modify, transfer, assign, use or exploit the contents or parts thereof
+without our prior written consent." So this portal ships with `enabled: false`.
+Switch it on only for your own job search: keep volume low, and do not
+republish, store or commercially use the results.
 
 ## Commands
 
