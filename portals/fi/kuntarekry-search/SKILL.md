@@ -85,7 +85,7 @@ when the posting asks for applications by email).
 ```bash
 # Internships in the capital region, newest first
 bun run .agents/skills/kuntarekry-search/cli/src/cli.ts search --type internship -l Helsinki,Espoo,Vantaa --format table
-# The same by keyword, for internships the employer did not tag as such
+# Broader keyword check: also finds untagged internships, but can return other jobs
 bun run .agents/skills/kuntarekry-search/cli/src/cli.ts search -q harjoittelija -l Uusimaa --format table
 
 # Finance and analytics roles anywhere, posted in the last week
